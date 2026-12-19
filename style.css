@@ -14,3 +14,6 @@ code { font-size:.9em; overflow-wrap:anywhere; }
 ul { padding-left:1.4em; }
 main > h2 { border-top:1px solid var(--line); padding-top:1.2em; }
 .apps { list-style:none; padding:0; }
+.toc h2 { margin-top:1.2em; }
+.toc li { margin:.25em 0; }
+h2[id] { scroll-margin-top:12px; }
